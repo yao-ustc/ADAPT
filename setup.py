@@ -19,8 +19,8 @@ setup(
         "torch>=2.0.0",
         "transformers>=4.31.0",
         "Pillow>=9.0.0",
-        "numpy>=1.21.0",
-        "opencv-python>=4.6.0",
+        "numpy==1.26.4",
+        "opencv-python-headless==4.11.0.86",
         "tqdm>=4.64.0",
     ],
     classifiers=[
